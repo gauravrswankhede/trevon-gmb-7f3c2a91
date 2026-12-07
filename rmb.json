@@ -1,6 +1,6 @@
 {
  "source": "RateMyBiz (get.ratemybiz.xyz)",
- "checked_at": "2026-11-23T23:08:00+05:30",
+ "checked_at": "2026-12-08T00:30:00+05:30",
  "hotels": [
   {
    "key": "chakrata",
@@ -8,29 +8,29 @@
    "city": "Chakrata",
    "status": "connected",
    "rating": 4.9,
-   "reviews": 471,
+   "reviews": 474,
    "new_month": 1,
-   "month": "Nov 2026",
+   "month": "Dec 2026",
    "goal_rating": null,
    "goal_needed": null,
-   "unreplied": 13,
-   "unreplied_note": "Apr–Sep reviews, incl. 3 negative (fungus/hygiene 13 Sep, bed bugs 21 Jul, rude manager 31 May)",
-   "local_rank": 4,
+   "unreplied": 3,
+   "unreplied_note": "13 Sep, 21 Jul, 31 May, all negative (1★ fungus/hygiene, 3★ bed bugs, 1★ no activities/management)",
+   "local_rank": 3,
    "local_of": 20,
    "review_score": 5.6,
    "maps": {
     "top3": 0,
-    "top10": 0,
-    "top20": 3,
+    "top10": 1,
+    "top20": 2,
     "beyond": 6,
-    "best": "11",
+    "best": "10",
     "keyword": "Hotel",
     "radius_km": 5,
     "data_month": "Nov 2026",
-    "updated": "17 Nov 2026"
+    "updated": "1 Dec 2026"
    },
-   "ai": "SEO agent auto-replies to new reviews (3 replies on 23 Nov)",
-   "complaint": "Room hygiene (fungus, bed bugs); power cuts with no generator, weak Wi-Fi; rude management; limited food variety"
+   "ai": "SEO agent replying to ~5 reviews a day (latest 7 Dec); GEO agent published 1 guide (4 Dec); Social agent posted 1 caption (1 Dec)",
+   "complaint": "Room hygiene (fungus, bed bugs); power cuts with no generator, weak Wi-Fi; rude management; limited food variety; no activities, construction noise"
   },
   {
    "key": "dhanbad",
@@ -38,29 +38,29 @@
    "city": "Dhanbad",
    "status": "connected",
    "rating": 4.8,
-   "reviews": 260,
-   "new_month": 5,
-   "month": "Nov 2026",
+   "reviews": 283,
+   "new_month": 9,
+   "month": "Dec 2026",
    "goal_rating": 4.9,
-   "goal_needed": 260,
+   "goal_needed": 283,
    "unreplied": 0,
    "unreplied_note": "",
-   "local_rank": 6,
+   "local_rank": 8,
    "local_of": 20,
    "review_score": 5.1,
    "maps": {
-    "top3": 0,
-    "top10": 4,
-    "top20": 3,
-    "beyond": 2,
-    "best": "4",
+    "top3": 1,
+    "top10": 3,
+    "top20": 1,
+    "beyond": 4,
+    "best": "3",
     "keyword": "Hotel",
     "radius_km": 5,
     "data_month": "Nov 2026",
-    "updated": "17 Nov 2026"
+    "updated": "1 Dec 2026"
    },
-   "ai": "SEO agent auto-replies to new reviews; GEO agent published 3 local travel guides (17, 20, 23 Nov)",
-   "complaint": "Slow restaurant service; one rude staff member; parking; items out of stock"
+   "ai": "SEO agent auto-replies to new reviews (latest 6 Dec); GEO agent published 4 local guides (26, 29 Nov; 2, 5 Dec)",
+   "complaint": "Occasional rude staff; slow restaurant service; desserts out of stock without telling guests; no parking"
   },
   {
    "key": "gurugram",
@@ -68,14 +68,14 @@
    "city": "Gurugram",
    "status": "connected",
    "rating": 4.8,
-   "reviews": 53,
-   "new_month": 7,
-   "month": "Nov 2026",
+   "reviews": 58,
+   "new_month": 3,
+   "month": "Dec 2026",
    "goal_rating": 4.9,
-   "goal_needed": 53,
-   "unreplied": 9,
-   "unreplied_note": "Jun–Nov reviews (latest 18 Nov), incl. 2 negative (1★ food service 23 Jul, 3★ 8 Jul)",
-   "local_rank": 13,
+   "goal_needed": 58,
+   "unreplied": 5,
+   "unreplied_note": "Jun–Jul reviews, incl. 3 negative (1★ food service 23 Jul, 3★ 8 Jul, damaged linen/TV 28 Jun)",
+   "local_rank": 11,
    "local_of": 21,
    "review_score": 4.8,
    "maps": {
@@ -86,10 +86,10 @@
     "best": "21+",
     "keyword": "Hotel",
     "radius_km": 5,
-    "data_month": "Oct 2026",
-    "updated": "2 Nov 2026"
+    "data_month": "Nov 2026",
+    "updated": "1 Dec 2026"
    },
-   "ai": "SEO agent replied to 1 review, 1 reply failed to publish (integration error, 18 Nov); GEO agent published 1 guide (18 Nov)",
+   "ai": "SEO agent auto-replies to new reviews (latest 6 Dec); GEO agent published 2 guides (25 Nov, 2 Dec)",
    "complaint": "Food service; damaged linen and TV not working; missing in-room essentials (soap, water, fridge)"
   },
   {
@@ -98,28 +98,28 @@
    "city": "Haldwani",
    "status": "connected",
    "rating": 4.6,
-   "reviews": 328,
-   "new_month": 2,
-   "month": "Nov 2026",
+   "reviews": 333,
+   "new_month": 4,
+   "month": "Dec 2026",
    "goal_rating": 4.7,
-   "goal_needed": 110,
-   "unreplied": 1,
-   "unreplied_note": "13 Nov (5★)",
-   "local_rank": 2,
-   "local_of": 20,
-   "review_score": 5.4,
+   "goal_needed": 111,
+   "unreplied": 0,
+   "unreplied_note": "",
+   "local_rank": 6,
+   "local_of": 21,
+   "review_score": 6.8,
    "maps": {
-    "top3": 1,
-    "top10": 1,
-    "top20": 2,
-    "beyond": 5,
-    "best": "3",
-    "keyword": "Hotel",
-    "radius_km": 5,
+    "top3": 0,
+    "top10": 0,
+    "top20": 0,
+    "beyond": 9,
+    "best": "21+",
+    "keyword": "Banquet hall for shadi",
+    "radius_km": 10,
     "data_month": "Nov 2026",
-    "updated": "15 Nov 2026"
+    "updated": "1 Dec 2026"
    },
-   "ai": "GEO agent published local travel guides (18 and 21 Nov)",
+   "ai": "GEO agent published 5 local guides (24, 27, 30 Nov; 3, 6 Dec)",
    "complaint": "Staff conduct incidents (security guard); prices differ from booking sites"
   },
   {
@@ -127,17 +127,17 @@
    "name": "Trevon Hotels & Resorts Goa",
    "city": "Goa (Candolim)",
    "status": "connected",
-   "rating": 4.2,
-   "reviews": 558,
-   "new_month": 14,
-   "month": "Nov 2026",
-   "goal_rating": 4.3,
-   "goal_needed": 80,
+   "rating": 4.3,
+   "reviews": 571,
+   "new_month": 2,
+   "month": "Dec 2026",
+   "goal_rating": 4.4,
+   "goal_needed": 96,
    "unreplied": 2,
    "unreplied_note": "15 and 16 Nov, both negative (1★ no extra bed for child; 3★)",
    "local_rank": 20,
    "local_of": 21,
-   "review_score": 4.5,
+   "review_score": 4.7,
    "maps": {
     "top3": 0,
     "top10": 0,
@@ -147,10 +147,40 @@
     "keyword": "Hotel",
     "radius_km": 5,
     "data_month": "Nov 2026",
-    "updated": "16 Nov 2026"
+    "updated": "1 Dec 2026"
    },
-   "ai": "SEO agent auto-replies to new reviews (3 replies on 23 Nov)",
-   "complaint": "Rude reception/management; towel, extra-bed and slipper policies; parking; room cleaned without consent"
+   "ai": "SEO agent replied to ~47 reviews (29 Nov–7 Dec); GEO agent published 3 guides (1, 4, 7 Dec)",
+   "complaint": "Rude reception/management; towel, extra-bed and slipper policies; no parking; room cleaned without consent; food value"
+  },
+  {
+   "key": "ranchi",
+   "name": "Trevon Ranchi",
+   "city": "Ranchi",
+   "status": "connected",
+   "rating": 3.4,
+   "reviews": 561,
+   "new_month": 3,
+   "month": "Dec 2026",
+   "goal_rating": 3.5,
+   "goal_needed": 38,
+   "unreplied": 2,
+   "unreplied_note": "1 and 5 Dec, both negative (1★ no drinking water/no response; 2★ service and room amenities)",
+   "local_rank": 21,
+   "local_of": 21,
+   "review_score": 3.6,
+   "maps": {
+    "top3": 0,
+    "top10": 0,
+    "top20": 0,
+    "beyond": 9,
+    "best": "21+",
+    "keyword": "Hotel",
+    "radius_km": 5,
+    "data_month": "Nov 2026",
+    "updated": "1 Dec 2026"
+   },
+   "ai": "SEO agent replied to ~43 reviews (30 Nov–7 Dec); Social agent posted 30 Nov (7 Dec post shows 'Missing Data')",
+   "complaint": "Slow service and weak management follow-up; basic room amenities (drinking water)"
   },
   {
    "key": "delhi",
@@ -159,9 +189,9 @@
    "status": "not_connected"
   },
   {
-   "key": "ranchi",
-   "name": "Trevon Ranchi",
-   "city": "Ranchi",
+   "key": "siyaramaya",
+   "name": "Trevon Siya Ramaya Inn",
+   "city": "Location not set",
    "status": "not_connected"
   },
   {
@@ -237,6 +267,47 @@
     "goa": {
      "rating": 4.2,
      "reviews": 558,
+     "unreplied": 2,
+     "maps_top10": 0
+    }
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "hotels": {
+    "chakrata": {
+     "rating": 4.9,
+     "reviews": 474,
+     "unreplied": 3,
+     "maps_top10": 1
+    },
+    "dhanbad": {
+     "rating": 4.8,
+     "reviews": 283,
+     "unreplied": 0,
+     "maps_top10": 4
+    },
+    "gurugram": {
+     "rating": 4.8,
+     "reviews": 58,
+     "unreplied": 5,
+     "maps_top10": 0
+    },
+    "haldwani": {
+     "rating": 4.6,
+     "reviews": 333,
+     "unreplied": 0,
+     "maps_top10": 0
+    },
+    "goa": {
+     "rating": 4.3,
+     "reviews": 571,
+     "unreplied": 2,
+     "maps_top10": 0
+    },
+    "ranchi": {
+     "rating": 3.4,
+     "reviews": 561,
      "unreplied": 2,
      "maps_top10": 0
     }
