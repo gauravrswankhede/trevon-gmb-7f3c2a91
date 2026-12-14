@@ -1,6 +1,6 @@
 {
  "source": "RateMyBiz (get.ratemybiz.xyz)",
- "checked_at": "2026-12-08T00:30:00+05:30",
+ "checked_at": "2026-12-14T22:39:50+05:30",
  "hotels": [
   {
    "key": "chakrata",
@@ -8,8 +8,8 @@
    "city": "Chakrata",
    "status": "connected",
    "rating": 4.9,
-   "reviews": 474,
-   "new_month": 1,
+   "reviews": 475,
+   "new_month": 2,
    "month": "Dec 2026",
    "goal_rating": null,
    "goal_needed": null,
@@ -29,7 +29,7 @@
     "data_month": "Nov 2026",
     "updated": "1 Dec 2026"
    },
-   "ai": "SEO agent replying to ~5 reviews a day (latest 7 Dec); GEO agent published 1 guide (4 Dec); Social agent posted 1 caption (1 Dec)",
+   "ai": "SEO agent replying to ~5 reviews a day (latest 14 Dec); GEO agent published 1 guide (12 Dec; 11 Dec generation failed); Social agent posted 1 caption (8 Dec)",
    "complaint": "Room hygiene (fungus, bed bugs); power cuts with no generator, weak Wi-Fi; rude management; limited food variety; no activities, construction noise"
   },
   {
@@ -38,11 +38,11 @@
    "city": "Dhanbad",
    "status": "connected",
    "rating": 4.8,
-   "reviews": 283,
-   "new_month": 9,
+   "reviews": 288,
+   "new_month": 14,
    "month": "Dec 2026",
    "goal_rating": 4.9,
-   "goal_needed": 283,
+   "goal_needed": 288,
    "unreplied": 0,
    "unreplied_note": "",
    "local_rank": 8,
@@ -59,7 +59,7 @@
     "data_month": "Nov 2026",
     "updated": "1 Dec 2026"
    },
-   "ai": "SEO agent auto-replies to new reviews (latest 6 Dec); GEO agent published 4 local guides (26, 29 Nov; 2, 5 Dec)",
+   "ai": "SEO agent auto-replies to new reviews (latest 11 Dec); GEO agent published 3 local guides (8, 11, 14 Dec)",
    "complaint": "Occasional rude staff; slow restaurant service; desserts out of stock without telling guests; no parking"
   },
   {
@@ -89,7 +89,7 @@
     "data_month": "Nov 2026",
     "updated": "1 Dec 2026"
    },
-   "ai": "SEO agent auto-replies to new reviews (latest 6 Dec); GEO agent published 2 guides (25 Nov, 2 Dec)",
+   "ai": "SEO agent auto-replies to new reviews (latest 6 Dec); GEO agent publishes a weekly guide (latest 9 Dec)",
    "complaint": "Food service; damaged linen and TV not working; missing in-room essentials (soap, water, fridge)"
   },
   {
@@ -98,8 +98,8 @@
    "city": "Haldwani",
    "status": "connected",
    "rating": 4.6,
-   "reviews": 333,
-   "new_month": 4,
+   "reviews": 332,
+   "new_month": 3,
    "month": "Dec 2026",
    "goal_rating": 4.7,
    "goal_needed": 111,
@@ -119,7 +119,7 @@
     "data_month": "Nov 2026",
     "updated": "1 Dec 2026"
    },
-   "ai": "GEO agent published 5 local guides (24, 27, 30 Nov; 3, 6 Dec)",
+   "ai": "GEO agent publishes a local guide every 3 days (latest 9, 12 Dec)",
    "complaint": "Staff conduct incidents (security guard); prices differ from booking sites"
   },
   {
@@ -128,13 +128,13 @@
    "city": "Goa (Candolim)",
    "status": "connected",
    "rating": 4.3,
-   "reviews": 571,
-   "new_month": 2,
+   "reviews": 578,
+   "new_month": 9,
    "month": "Dec 2026",
    "goal_rating": 4.4,
-   "goal_needed": 96,
-   "unreplied": 2,
-   "unreplied_note": "15 and 16 Nov, both negative (1★ no extra bed for child; 3★)",
+   "goal_needed": 97,
+   "unreplied": 0,
+   "unreplied_note": "",
    "local_rank": 20,
    "local_of": 21,
    "review_score": 4.7,
@@ -149,8 +149,8 @@
     "data_month": "Nov 2026",
     "updated": "1 Dec 2026"
    },
-   "ai": "SEO agent replied to ~47 reviews (29 Nov–7 Dec); GEO agent published 3 guides (1, 4, 7 Dec)",
-   "complaint": "Rude reception/management; towel, extra-bed and slipper policies; no parking; room cleaned without consent; food value"
+   "ai": "SEO agent replied to ~47 reviews (6–14 Dec); GEO agent published 3 guides (7, 10, 13 Dec)",
+   "complaint": "Rude reception/management; towel, extra-bed and slipper policies; no parking; food value"
   },
   {
    "key": "ranchi",
@@ -158,13 +158,13 @@
    "city": "Ranchi",
    "status": "connected",
    "rating": 3.4,
-   "reviews": 561,
-   "new_month": 3,
+   "reviews": 570,
+   "new_month": 12,
    "month": "Dec 2026",
    "goal_rating": 3.5,
-   "goal_needed": 38,
-   "unreplied": 2,
-   "unreplied_note": "1 and 5 Dec, both negative (1★ no drinking water/no response; 2★ service and room amenities)",
+   "goal_needed": 39,
+   "unreplied": 3,
+   "unreplied_note": "1, 5 and 10 Dec, incl. 2 negative (1★ no drinking water/no response; 2★ service and room amenities)",
    "local_rank": 21,
    "local_of": 21,
    "review_score": 3.6,
@@ -179,7 +179,7 @@
     "data_month": "Nov 2026",
     "updated": "1 Dec 2026"
    },
-   "ai": "SEO agent replied to ~43 reviews (30 Nov–7 Dec); Social agent posted 30 Nov (7 Dec post shows 'Missing Data')",
+   "ai": "SEO agent replied to ~48 reviews (7–14 Dec); Social agent posted 14 Dec (7 Dec post shows 'Missing Data')",
    "complaint": "Slow service and weak management follow-up; basic room amenities (drinking water)"
   },
   {
@@ -309,6 +309,47 @@
      "rating": 3.4,
      "reviews": 561,
      "unreplied": 2,
+     "maps_top10": 0
+    }
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "hotels": {
+    "chakrata": {
+     "rating": 4.9,
+     "reviews": 475,
+     "unreplied": 3,
+     "maps_top10": 1
+    },
+    "dhanbad": {
+     "rating": 4.8,
+     "reviews": 288,
+     "unreplied": 0,
+     "maps_top10": 4
+    },
+    "gurugram": {
+     "rating": 4.8,
+     "reviews": 58,
+     "unreplied": 5,
+     "maps_top10": 0
+    },
+    "haldwani": {
+     "rating": 4.6,
+     "reviews": 332,
+     "unreplied": 0,
+     "maps_top10": 0
+    },
+    "goa": {
+     "rating": 4.3,
+     "reviews": 578,
+     "unreplied": 0,
+     "maps_top10": 0
+    },
+    "ranchi": {
+     "rating": 3.4,
+     "reviews": 570,
+     "unreplied": 3,
      "maps_top10": 0
     }
    }
